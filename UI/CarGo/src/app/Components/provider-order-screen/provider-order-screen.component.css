@@ -1,0 +1,128 @@
+/* General Page Styling */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #1f1f1f; /* Dark background for the whole page */
+    font-family: Arial, sans-serif;
+    color: #fff;
+    overflow: auto; /* Enable scrolling */
+  }
+
+  /* Provider Data Card Styling (Updated to be larger and grey) */
+.card.provider-data {
+    border: 1px solid #0e0e0e; /* Dark border to match the theme */
+    border-radius: 10px;
+    background: rgba(14, 14, 14, 0.9); /* Dark grey with some transparency */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5); /* Larger shadow for emphasis */
+    color: #fff; /* Text color to match the background */
+    margin-bottom: 50px; /* Extra spacing between provider data and next section */
+    padding: 20px; /* Extra padding for larger card */
+    font-size: 1.2rem; /* Larger text for better readability */
+  }
+  
+  /* Provider Data Card Title */
+  .card.provider-data .card-title {
+    color: #f9b342; /* Accent color for title */
+    font-size: 1.5rem; /* Larger title */
+    font-weight: bold;
+  }
+  
+  /* Provider Data Text (Content) */
+  .card.provider-data .card-body p {
+    color: #ccc; /* Soft light grey for text */
+    font-size: 1.1rem; /* Slightly larger for readability */
+    margin-bottom: 10px; /* Extra margin for spacing between paragraphs */
+  }
+  
+  /* Background Styling */
+  .container {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.7); /* Dark background with transparency for the container */
+    box-shadow: 0 4px 6px rgba(28, 28, 28, 0.2);
+  }
+  
+  
+  /* Container */
+  .container {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(11, 11, 11, 0.5); /* Semi-transparent background */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Provider Data Card Styling */
+  .card {
+    border: 1px solid #444; /* Dark border to match the theme */
+    border-radius: 10px;
+    background: rgba(46, 46, 46, 0.7); /* Dark grey/black with some transparency */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Subtle shadow */
+    color: #fff; /* Text color to match the background */
+    margin-bottom: 20px;
+  }
+  
+  .card .card-title {
+    color: #f9b342; /* Accent color for headings */
+  }
+  
+  .card .card-body {
+    font-size: 1rem;
+    color: #ddd; /* Soft color for text */
+  }
+  
+  .card .card-body p {
+    color: #ccc; /* Slightly lighter text */
+  }
+  
+  /* Pending Orders Card Styling */
+  .card.mt-3 {
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.7); /* Transparent black */
+    color: #fff; /* Ensures the text is readable */
+  }
+  
+  .card.mt-3:hover {
+    transform: scale(1.02); /* Zoom effect on hover */
+    box-shadow: 0 6px 12px rgba(11, 11, 11, 0.3); /* More pronounced shadow */
+  }
+  
+  /* Card Header Styling */
+  .card-header {
+    background: rgba(0, 0, 0, 0.8); /* Dark header */
+    color: #f9b342;
+  }
+  
+  /* Selected Order Highlight Styling */
+  .selected {
+    border: 2px solid #f9b342; /* Highlight with accent color */
+    background-color: rgba(255, 103, 0, 0.1); /* Subtle orange highlight */
+  }
+  
+  /* Button Styling for Accept/Reject */
+  .btn-success {
+    background-color: #084e02;
+    border-color: #084e02;
+  }
+  
+  .btn-success:hover {
+    background-color: #084e02;
+    border-color: #084e02;
+  }
+  
+  .btn-danger {
+    background-color: #60020b;
+    border-color: #dc3545;
+  }
+  
+  .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+  }
+  

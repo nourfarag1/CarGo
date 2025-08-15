@@ -1,0 +1,49 @@
+# ===================================================================
+# General
+# ===================================================================
+.DS_Store
+*.swp
+*~
+
+# ===================================================================
+# .NET / Visual Studio
+# ===================================================================
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+Log/
+
+# Visual Studio files
+.vs/
+.vscode/
+
+# ===================================================================
+# Node / Angular
+# ===================================================================
+# Dependency directories
+node_modules/
+
+# Build results
+dist/
+coverage/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

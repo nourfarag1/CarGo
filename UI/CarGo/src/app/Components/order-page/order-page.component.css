@@ -1,0 +1,158 @@
+/* General Page Styling */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(to bottom right, #1f1c3f, #675389); /* Dark blue to purple gradient */
+  font-family: Arial, sans-serif;
+  color: #fff; /* Light text to contrast with the dark background */
+  overflow: auto;
+}
+
+.container {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 1200px;
+  padding: 10px;
+  border-radius: 10px;
+  background: transparent; /* Removed white background for a more immersive design */
+}
+
+/* Card Styling */
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle light border */
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.8); /* Black background with slight transparency */
+  color: #fff; /* Light text color for contrast */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.6); /* Dark shadow to fit the theme */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.8); /* More intense shadow on hover */
+}
+
+.card .card-title {
+  font-weight: bold;
+  color: #f9b342; /* Accent color */
+}
+
+.card .card-header {
+  background: rgba(0, 0, 0, 0.7); /* Dark header with a hint of transparency */
+  color: #f9b342; /* Accent color for header */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Lighter bottom border */
+}
+
+.card-body p {
+  margin-bottom: 10px;
+  color: #ddd; /* Soft gray text for readability */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.btn-success {
+  background-color: #c94000;
+  border-color: #a95200;
+}
+
+.btn-success:hover {
+  background-color: #ff5100;
+  border-color: #ff5100;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+}
+
+/* Overlay for Order in Progress */
+.order-in-progress-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3); /* Dim overlay effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999; /* Keeps it above other elements */
+}
+
+.overlay-card {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.overlay-card .spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+.overlay-card h5 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+/* Service Selection Cards */
+.card.h-100 {
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card.h-100:hover {
+  transform: scale(1.05); /* Slight zoom effect */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7); /* Enhanced shadow for hover */
+}
+
+.card.border-primary {
+  border: 2px solid #007bff; /* Accent border for selected service */
+  background-color: rgba(0, 0, 0, 0.85); /* Slightly lighter background for selection */
+}
+
+/* Headers */
+h2 {
+  font-size: 24px;
+  color: #f9b342; /* Accent color */
+  margin: 20px 0;
+}
+
+/* Loading Indicator for the Map */
+.card-body p {
+  color: #777;
+}
+
+p.strong {
+  font-weight: bold;
+}
+
+/* Ensure Selected Service Matches Visual Identity */
+.service-options.selected {
+  border: 2px solid green;
+  background-color: #f0fff0;
+}
+
+/* Map */
+google-map {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}

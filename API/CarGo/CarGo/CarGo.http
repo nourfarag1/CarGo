@@ -1,0 +1,6 @@
+@CarGo_HostAddress = http://localhost:5219
+
+GET {{CarGo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,38 @@
+<div class="container mt-5">
+    <!-- Provider Data Section -->
+    <div class="card provider-data mb-3"> <!-- Added provider-data class here -->
+        <div class="card-body">
+            <h5 class="card-title">Provider: {{ fullName }}</h5>
+            <p><strong>Username:</strong> {{ userName }}</p>
+            <p><strong>Total Earnings:</strong> ${{ totalEarnings }}</p>
+            <p><strong>Current Location:</strong> Latitude: {{ latitude }}, Longitude: {{ longitude }}</p>
+        </div>
+    </div>
+
+    <!-- Pending Orders Section -->
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Pending Orders</h5>
+
+            <div *ngIf="pendingOrders.length === 0" class="alert alert-info">
+                No pending orders at the moment.
+            </div>
+
+            <!-- List of Pending Orders as Clickable Cards -->
+            <div *ngFor="let order of pendingOrders" class="card mt-3" [class.selected]="selectedOrder === order" (click)="selectOrder(order)">
+                <div class="card-body">
+                    <h6 class="card-title">Client: {{ order.clientUsername }}</h6>
+                    <p class="card-text"><strong>Service:</strong> {{ order.serviceName }}</p>
+                    <p class="card-text"><strong>Base Price:</strong> ${{ order.basePrice }}</p>
+                    <p class="card-text"><strong>Distance:</strong> {{ order.distance.toFixed(2) }} km</p>
+                    
+                    <!-- Buttons for Selected Order -->
+                    <div *ngIf="selectedOrder === order" class="mt-3">
+                        <button class="btn btn-success mr-2" (click)="acceptOrder(order.orderId)">Accept</button>
+                        <button class="btn btn-danger" (click)="rejectOrder(order.orderId)">Reject</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,95 @@
+/* Active Order Card Styling */
+.card.shadow-lg {
+  border: 1px solid #444; /* Dark border for the card */
+  border-radius: 10px;
+  background: rgba(20, 20, 20, 0.9); /* Dark grey with some transparency */
+  color: #f1f1f1; /* Light text for better contrast */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); /* Elevated shadow */
+}
+
+/* Header Styling */
+.card-header {
+  background: #007bff; /* Bright blue for contrast */
+  color: #fff; /* White text for better readability */
+  padding: 10px 20px;
+  border-radius: 10px 10px 0 0; /* Rounded top corners */
+  font-size: 1.2rem;
+}
+
+.card-header h4 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.card-header small {
+  font-size: 0.9rem;
+  display: block;
+  margin-top: 5px;
+}
+
+/* Body Styling */
+.card-body {
+  padding: 20px;
+  font-size: 1rem;
+}
+
+.card-body h5 {
+  color: #f9b342; /* Accent color for section headings */
+  margin-bottom: 10px;
+}
+
+.card-body ul {
+  padding-left: 20px; /* Indent for list items */
+}
+
+.card-body ul li {
+  margin-bottom: 8px;
+  color: #d6d6d6;
+}
+
+/* Finalization Buttons */
+.mt-3 .btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+}
+
+/* Chat Box Styling */
+.chat-box {
+  background: #232323; /* Darker grey for chat box */
+  color: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow-y: scroll;
+}
+
+.chat-box div {
+  margin-bottom: 10px;
+}
+
+.chat-box strong {
+  color: #007bff; /* Accent color for sender's name */
+}
+
+.input-group .form-control {
+  border-radius: 0;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.input-group .btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Footer Styling */
+.card-footer {
+  background: rgba(50, 50, 50, 0.9); /* Dark grey footer */
+  color: #a1a1a1; /* Muted text */
+  padding: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+  border-radius: 0 0 10px 10px; /* Rounded bottom corners */
+}

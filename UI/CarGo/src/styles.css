@@ -1,0 +1,37 @@
+/* Ensure the body fills the entire viewport */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    background: #202020; /* Solid dark grey background to avoid white frame */
+  }
+  
+  /* Create a container that holds the blurred background */
+  body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(191deg, #030303 70%, #ff7043 30%); /* More vibrant orange */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps the background in place while scrolling */
+    filter: blur(8px); /* Blurs the background */
+    z-index: -1; /* Places the background behind the content */
+  }
+  
+  /* Styles for your other page elements */
+  .app-root {
+    position: relative;
+    z-index: 1; /* Ensures the content stays above the blurred background */
+  }
+  
+  .container {
+    position: relative;
+    z-index: 1; /* Ensures the content of the container is above the background */
+  }
+  

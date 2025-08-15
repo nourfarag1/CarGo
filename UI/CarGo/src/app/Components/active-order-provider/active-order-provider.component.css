@@ -1,0 +1,110 @@
+/* Active Order Card Styling */
+.card.shadow-lg {
+  border: 1px solid #444;
+  border-radius: 10px;
+  background-color: #f8f9fa; /* Light grey for improved readability */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+  color: #212529; /* Dark text for contrast */
+}
+
+/* Header Styling */
+.card-header {
+  background-color: #101010; /* Success green */
+  color: #fff; /* White text for contrast */
+  padding: 15px 20px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* Subtitle Styling */
+.card-header small {
+  font-size: 1rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Card Body Styling */
+.card-body {
+  background-color: rgb(57, 57, 57);
+  color: #fff;
+  padding: 20px;
+}
+
+.card-body h5 {
+  color: #a0a0a0;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.card-body ul {
+  list-style: none; /* Remove default bullet styling */
+  padding: 0;
+}
+
+.card-body ul li {
+  padding: 8px 0;
+  font-size: 1rem;
+}
+
+/* Action Buttons */
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+/* Chat Box Styling */
+.chat-box {
+  background: #3d3d3d;
+  border: 1px solid #151515;
+  border-radius: 8px;
+  overflow-y: auto;
+}
+
+.chat-box div {
+  margin-bottom: 10px;
+}
+
+.chat-box strong {
+  color: #ababab;
+}
+
+.chat-box {
+  color: #fff;
+}
+
+/* Footer Styling */
+.card-footer {
+  background-color: #3f3f3f;
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 15px;
+  border-radius: 0 0 10px 10px;
+}
+
+h6{
+  color: #fdfdfd;
+  font-weight: bold;
+}
+
+h5{
+  color: #fdfdfd;
+  font-weight: bold;
+}
+
+text-muted{
+  color: #fdfdfd;
+}

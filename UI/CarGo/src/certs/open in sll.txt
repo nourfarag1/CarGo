@@ -1,0 +1,1 @@
+ng serve --ssl --ssl-key src/certs/ssl.key --ssl-cert src/certs/ssl.crt --host 0.0.0.0 --port 4200 --disable-host-check

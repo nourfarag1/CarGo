@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarGo - Main Screen</title></head>
+    <body>
+        <div class="container">
+            <h1>Welcome to CarGo!</h1>
+            <p>Your trusted solution for on-location car services.</p>
+    
+            <div class="card-container">
+                <div class="card" id="login-card" (click)="navigateToLogin()">
+                    <h2>Login</h2>
+                    <p>Access your account to order services.</p>
+                </div>
+    
+                <div class="card" id="about-card">
+                    <h2>About</h2>
+                    <p>Learn more about CarGo and its services.</p>
+                </div>
+            </div>
+        </div>
+    
+        <div class="car-animation">
+            <!-- <img src="https://img.freepik.com/premium-photo/professional-washing-sports-car-with-water-pressure-washer-preparing-glossy-american-classic-concept-car-detailing-vintage-vehicles-pressure-washing-classic-cars-automotive-cleaning_864588-77357.jpg" alt="3D Car" /> -->
+        </div>
+    
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const carImg = document.querySelector(".car-animation img");
+                carImg.addEventListener("animationend", () => {
+                    console.log("Car animation completed");
+                });
+            });
+        </script>
+    </body>
+    </html>

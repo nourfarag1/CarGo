@@ -1,0 +1,69 @@
+<div class="container provider-dashboard">
+  <h1 class="my-4 text-center text-white">Welcome, {{ fullName }}</h1>
+
+  <!-- Account Information Section -->
+  <div class="card shadow-lg mb-4 bg-dark text-white">
+    <div class="card-header bg-success text-white">
+      <h2 class="mb-0">Account Information</h2>
+    </div>
+    <div class="card-body">
+      <p><strong>Full Name:</strong> {{ fullName }}</p>
+      <p><strong>Username:</strong> {{ userName }}</p>
+    </div>
+  </div>
+
+  <!-- Total Earnings Section -->
+  <div class="card shadow-lg mb-4 bg-dark text-white">
+    <div class="card-header bg-success text-white">
+      <h2 class="mb-0">Total Earnings</h2>
+    </div>
+    <div class="card-body">
+      <p><strong>Total:</strong> {{ totalEarnings + " EGP" }}</p>
+    </div>
+  </div>
+
+  <!-- Previous Orders Section -->
+  <div class="card shadow-lg mb-4 bg-dark text-white">
+    <div class="card-header bg-primary text-white">
+      <h2 class="mb-0">Previous Orders</h2>
+    </div>
+    <div class="card-body">
+      <div *ngIf="previousOrders.length > 0">
+        <ul class="list-group">
+          <li *ngFor="let order of previousOrders" class="list-group-item bg-secondary text-white">
+            <strong>Order #:</strong> {{ order.orderId }} - 
+            <strong>Status:</strong> {{ order.status }} - 
+            <strong>Total:</strong> {{ order.totalPrice + " EGP" }}
+          </li>
+        </ul>
+      </div>
+      <div *ngIf="previousOrders.length === 0">
+        <p>No previous orders found.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Center Section -->
+  <div class="card shadow-lg mb-4 bg-dark text-white">
+    <div class="card-header bg-warning text-white">
+      <h2 class="mb-0">Notification Center</h2>
+    </div>
+    <div class="card-body">
+      <div *ngIf="notifications.length > 0">
+        <ul class="list-group">
+          <li *ngFor="let notification of notifications" class="list-group-item bg-secondary text-white">
+            {{ notification.message }}
+          </li>
+        </ul>
+      </div>
+      <div *ngIf="notifications.length === 0">
+        <p>No new notifications.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigate to Order Screen Button -->
+  <div class="text-center mt-4">
+    <button class="btn btn-primary btn-lg" (click)="navigateToOrderScreen()">Go to Order Screen</button>
+  </div>
+</div>

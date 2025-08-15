@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarGo", "CarGo\CarGo.csproj", "{09E16197-25AF-4974-8553-EBB5DA84FC10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentPortal", "..\..\..\Step2InWeb\API\StudentPortal\StudentPortal\StudentPortal.csproj", "{6324C644-B52F-4071-988C-97E7CE8CBF5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09E16197-25AF-4974-8553-EBB5DA84FC10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09E16197-25AF-4974-8553-EBB5DA84FC10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09E16197-25AF-4974-8553-EBB5DA84FC10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09E16197-25AF-4974-8553-EBB5DA84FC10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6324C644-B52F-4071-988C-97E7CE8CBF5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6324C644-B52F-4071-988C-97E7CE8CBF5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6324C644-B52F-4071-988C-97E7CE8CBF5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6324C644-B52F-4071-988C-97E7CE8CBF5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

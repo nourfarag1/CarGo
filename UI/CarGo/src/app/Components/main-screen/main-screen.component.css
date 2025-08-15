@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrgytBQG1eYptmJ-iPQTgqtxSlKMJ2XacVg&s'); /* Set the image as the background */
+    background-size: cover; /* Ensures the image covers the full screen */
+    background-position: center; /* Centers the image */
+    background-attachment: fixed; /* Keeps the background fixed while scrolling */
+    color: #ffffff;
+    overflow: hidden;
+    width: 1800px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: fill;
+    text-align: center;
+    margin: 0px;
+    margin-right: 0px;
+    backdrop-filter: blur(10px); /* Optional: Adds a blur effect to the background */
+    background-color: rgba(0, 0, 0, 0.5); /* Optional: Darkens the background for contrast */
+}
+
+h1 {
+    color: #ff8c00;
+    font-size: 3.5rem;
+    margin: 0;
+    animation: fade-in 1s ease-in-out;
+    font-weight: bold;
+}
+
+p {
+    font-size: 1.3rem;
+    color: #dcdcdc;
+    margin: 20px 0;
+    animation: fade-in 1.5s ease-in-out;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.card-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(30, 41, 59, 0.4); /* More transparent background */
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    text-align: center;
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.6);
+}
+
+.card h2 {
+    font-size: 1.8rem;
+    color: #ff8c00;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}

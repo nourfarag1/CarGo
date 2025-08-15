@@ -1,0 +1,67 @@
+<div class="container mt-4 welcome-screen">
+  <h2 class="welcome-title text-center">Welcome, {{ fullname }}</h2>
+
+  <!-- Action Cards or Services Section -->
+  <div *ngIf="!servicesLoaded; else servicesSection">
+    <div class="row mt-5">
+      <!-- Card 1: Make New Order -->
+      <div class="col-md-3 mb-3">
+        <div class="card action-card" (click)="navigateToNewOrder()">
+          <div class="card-body">
+            <h5 class="card-title">Make New Order</h5>
+            <p class="card-text">Click here to place a new order for car services.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2: See All Services -->
+      <div class="col-md-3 mb-3">
+        <div class="card action-card" (click)="loadServices()">
+          <div class="card-body">
+            <h5 class="card-title">See All Services</h5>
+            <p class="card-text">Browse all the available services we provide for your car.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3: See Previous Order -->
+      <div class="col-md-3 mb-3">
+        <div class="card action-card" (click)="navigateToPreviousOrder()">
+          <div class="card-body">
+            <h5 class="card-title">See Previous Order</h5>
+            <p class="card-text">Check the details of your previous order.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 4: See Account -->
+      <div class="col-md-3 mb-3">
+        <div class="card action-card" (click)="navigateToAccount()">
+          <div class="card-body">
+            <h5 class="card-title">See Account</h5>
+            <p class="card-text">View or update your account information.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <ng-template #servicesSection>
+    <div class="services-section">
+      <h2 class="text-center my-4">Available Services</h2>
+      <div class="row">
+        <div *ngFor="let service of services" class="col-md-4 mb-3">
+          <div class="card">
+            <div class="card-body bg-black">
+              <h5 class="card-title">{{ service.name }}</h5>
+              <p class="card-text">{{ service.description }}</p>
+              <p><strong>Price:</strong> {{ service.basePrice + " EGP"}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <button class="btn btn-secondary" (click)="servicesLoaded = false">Back</button>
+      </div>
+    </div>
+  </ng-template>
+  
+</div>
